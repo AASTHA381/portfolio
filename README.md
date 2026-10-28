@@ -29,10 +29,10 @@ The portfolio includes **Pixel's Recharge Run**, a procedural Three.js endless r
 ### 🛍️ SmartCart — *Should I buy this?*
 An AI decision assistant that reasons over your real budget, spending & goals to give an objective **Buy / Wait / Don't buy** — not just a price.
 
-<a href="https://smartcart-c2ci.onrender.com"><img src="https://raw.githubusercontent.com/AASTHA381/SmartCart/main/docs/screenshots/01-landing.png" width="640" alt="SmartCart"></a>
+<a href="https://aastha381.github.io/SmartCart/"><img src="https://raw.githubusercontent.com/AASTHA381/SmartCart/main/docs/screenshots/01-landing.png" width="640" alt="SmartCart"></a>
 
 **Domain:** Consumer fintech / generative AI · **Stack:** Node + Express, Groq LLM, PWA
-[🔗 Live](https://smartcart-c2ci.onrender.com) · [📄 PRD](https://github.com/AASTHA381/SmartCart/blob/main/docs/PRD.md) · [💻 Code](https://github.com/AASTHA381/SmartCart)
+[🔗 Live](https://aastha381.github.io/SmartCart/) · [📄 PRD](https://github.com/AASTHA381/SmartCart/blob/main/docs/PRD.md) · [💻 Code](https://github.com/AASTHA381/SmartCart)
 
 ---
 
@@ -40,7 +40,7 @@ An AI decision assistant that reasons over your real budget, spending & goals to
 
 | Project | What it does | Domain | Links |
 |---|---|---|---|
-| **🛍️ SmartCart** | AI "should I buy this?" verdict over your budget & goals | Consumer fintech / AI | [Live](https://smartcart-c2ci.onrender.com) · [PRD](https://github.com/AASTHA381/SmartCart/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/SmartCart) |
+| **🛍️ SmartCart** | AI "should I buy this?" verdict over your budget & goals | Consumer fintech / AI | [Live](https://aastha381.github.io/SmartCart/) · [PRD](https://github.com/AASTHA381/SmartCart/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/SmartCart) |
 | **🤝 TeamMatch** | Fit-ranked teammate matching for MBA group projects | Edu marketplace | [Live](https://aastha381.github.io/TeamMatch/) · [PRD](https://github.com/AASTHA381/TeamMatch/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/TeamMatch) |
 | **🌙 DayFlow** | Sleep planner that builds bedtime around class, gym & tasks | Health / productivity | [Live](https://aastha381.github.io/DayFlow-Sleep-Planner/) · [PRD](https://github.com/AASTHA381/DayFlow-Sleep-Planner/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/DayFlow-Sleep-Planner) |
 | **📚 ClassTrack** | Attendance tracker showing "safe skips left" per subject | Consumer utility | [Live](https://aastha381.github.io/Attendence-Tracker-App/) · [PRD](https://github.com/AASTHA381/Attendence-Tracker-App/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/Attendence-Tracker-App) |
