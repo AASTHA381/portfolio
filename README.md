@@ -1,14 +1,14 @@
 # 🧭 Aastha Saini — Product Portfolio
 
-**Analytical Product Manager building with AI.** I take real problems from 0→1 — research, spec, design, build, deploy — and write the PRD to match. Below are eight product builds, each with a full **PRD / case study** covering the problem, personas, intended metrics, flowcharts, roadmap and trade-offs.
+**Analytical Product Manager building with AI.** I take real problems from 0→1 — research, spec, design, build, deploy — and document the product decisions to match. Below are 16 product builds, each with source code and a **PRD / decision memo** covering the problem, user, mechanism, roadmap and trade-offs.
 
-> Every project links to a **detailed PRD** and **code**. Browser-based products link to live builds; LinkVault is installed from its repository in Chrome developer mode.
+> Every project links to **code** and its **PRD / decision memo** where applicable, plus live demos for hosted builds.
 
 ## AI product judgement
 
-- **2 generative-AI products:** SmartCart uses LLM reasoning for contextual purchase verdicts; LinkVault uses a user-selected provider for summaries.
-- **1 on-device ML use case:** DayFlow uses TensorFlow.js / MobileNet for photo-to-dismiss verification while its sleep engine remains rule-based.
-- **5 deterministic products:** Matching, financial modelling, consensus, attendance rules and habit logic remain transparent and predictable by design.
+- **8 generative-AI & RAG builds:** Saathi Bol (deterministic triage + guarded Hindi Q&A & vision), Echo (Whisper + citation-verified RAG), Semantic Cache + Router (−37% RAG LLM cost, 0 wrong hits), Interview Coach (evidence rubric + Vision OCR), GhostCue (voice-sync teleprompter + grounded interview co-pilot), SmartCart, LinkVault and AskDocs.
+- **2 predictive & on-device ML builds:** Sentinel (dual Gradient Boosting models for travel fraud + policy guardrails + entity graph) and DayFlow (TensorFlow.js / MobileNet photo-to-dismiss alarm; rule-based sleep engine).
+- **6 deterministic products:** Swiggy Campus Run (scheduled gate-hub batching + Swiggy Food MCP), TeamMatch, YatraYatri, FoodMatch, ClassTrack and PM Study Planner.
 
 The principle is simple: use AI where it creates enough user value to justify its uncertainty, cost and failure modes—not because it is fashionable.
 
@@ -40,6 +40,13 @@ An AI decision assistant that reasons over your real budget, spending & goals to
 
 | Project | What it does | Domain | Links |
 |---|---|---|---|
+| **🩺 Saathi Bol** | Voice-first Hindi assistant for rural ASHA workers + Doctor/ANM portal, 458 offline audio clips & 72h outbreak radar | Rural health / Guarded AI | [Code](https://github.com/AASTHA381/SaathiBol) |
+| **🎙️ Echo** | Turns customer interview recordings into citation-verified pain points, RICE/MoSCoW backlogs & PRDs | Product discovery / RAG | [Live](https://echo-voice-to-roadmap.vercel.app/) · [PRD](https://github.com/AASTHA381/echo-voice-to-roadmap/blob/main/PRD.md) · [Code](https://github.com/AASTHA381/echo-voice-to-roadmap) |
+| **🛡️ Sentinel** | Explainable travel-booking risk workbench for payment fraud & inventory abuse (dual Gradient Boosting + entity graph) | Fintech / Explainable ML | [Live](https://aastha381.github.io/sentinel-travel-risk-lab/) · [PRD](https://github.com/AASTHA381/sentinel-travel-risk-lab/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/sentinel-travel-risk-lab) |
+| **⚡ Semantic Cache + Router** | RAG cost layer with grey-zone verifier, cost-aware router & hybrid search (−37% LLM cost, 0 wrong hits) | AI infra / RAG | [Decision Memo](https://github.com/AASTHA381/semantic-cache-router/blob/main/DECISION_MEMO.md) · [Code](https://github.com/AASTHA381/semantic-cache-router) |
+| **🛵 Swiggy Campus Run** | Scheduled campus gate-hub batch ordering, UPI Hold pooling, Delivery Partner view & live Swiggy Food MCP | Consumer ops / Marketplace | [Live](https://swiggy-campus-run.vercel.app/) · [Code](https://github.com/AASTHA381/swiggy-campus-run) |
+| **👻 GhostCue** | Capture-invisible Electron webcam teleprompter with voice-sync scrolling, HDMI mirror safety & AI interview co-pilot | Desktop / On-device speech | [PRD](https://github.com/AASTHA381/GhostCue/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/GhostCue) |
+| **🎯 Interview Coach** | Evidence-scored AI interview coach (macOS Electron + VS Code agent mode) with Vision OCR & self-assessment gap tracking | Career tooling / AI | [Code](https://github.com/AASTHA381/interview-coach) |
 | **🛍️ SmartCart** | AI "should I buy this?" verdict over your budget & goals | Consumer fintech / AI | [Live](https://aastha381.github.io/SmartCart/) · [PRD](https://github.com/AASTHA381/SmartCart/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/SmartCart) |
 | **🤝 TeamMatch** | Fit-ranked teammate matching for MBA group projects | Edu marketplace | [Live](https://aastha381.github.io/TeamMatch/) · [PRD](https://github.com/AASTHA381/TeamMatch/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/TeamMatch) |
 | **🌙 DayFlow** | Sleep planner that builds bedtime around class, gym & tasks | Health / productivity | [Live](https://aastha381.github.io/DayFlow-Sleep-Planner/) · [PRD](https://github.com/AASTHA381/DayFlow-Sleep-Planner/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/DayFlow-Sleep-Planner) |
@@ -47,7 +54,8 @@ An AI decision assistant that reasons over your real budget, spending & goals to
 | **🔗 LinkVault** | Chrome extension: save links/docs with AI summaries | Productivity / KM | [PRD](https://github.com/AASTHA381/link-vault-extension/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/link-vault-extension) |
 | **🍛 FoodMatch** | Tinder-style group restaurant matcher, first match wins | Social / real-time | [Live](https://aastha381.github.io/tinder-style-restaurant-matcher/) · [PRD](https://github.com/AASTHA381/tinder-style-restaurant-matcher/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/tinder-style-restaurant-matcher) |
 | **🏔️ YatraYatri** | Live investment planner for a trek-tourism founder (real client) | B2B / SMB tool | [Live](https://aastha381.github.io/yatrayatri-planner/) · [PRD](https://github.com/AASTHA381/yatrayatri-planner/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/yatrayatri-planner) |
-| **🎯 PM Study Planner** | Flexible daily study planner with streaks & progress grids | Habit / learning | [Live](https://aastha381.github.io/pm-study-planner/) · [PRD](https://github.com/AASTHA381/pm-study-planner/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/pm-study-planner) |
+| **🎯 PM Study Planner** | Flexible daily study planner with streaks & progress grids | Habit / learning | [Live](https://aastha381.github.io/pm-study-planner/pm-tracker.html) · [PRD](https://github.com/AASTHA381/pm-study-planner/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/pm-study-planner) |
+| **📄 AskDocs** | Private "ask my PDF" RAG assistant with local MiniLM embeddings, FAISS retrieval & cited passages | Knowledge tool / RAG | [PRD](https://github.com/AASTHA381/pom-rag-chatbot/blob/main/docs/PRD.md) · [Code](https://github.com/AASTHA381/pom-rag-chatbot) |
 
 ---
 
